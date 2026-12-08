@@ -1,0 +1,38 @@
+TicketNow - versão PHP para XAMPP (corrigida)
+
+COMO INSTALAR
+1. Pare o Apache no painel do XAMPP (se estiver rodando).
+2. Apague a pasta antiga C:\xampp\htdocs\ticketnow (ou renomeie ela para não misturar arquivos).
+3. Extraia este ZIP inteiro dentro de C:\xampp\htdocs\
+   Você deve ficar com: C:\xampp\htdocs\TicketNowApp\
+4. Inicie o Apache no XAMPP.
+5. Abra no navegador: http://localhost/TicketNowApp/
+
+Login do gerente (admin):
+- Usuário: admin
+- Senha: Admin123
+
+Observações:
+- Não precisa de MySQL (usa arquivos JSON na pasta data/).
+- Se der erro de permissão ao gravar, clique com o botão direito na pasta data e uploads e permita escrita.
+- O arquivo .htaccess precisa do módulo rewrite do Apache (geralmente já vem ativo no XAMPP).
+
+Se ainda aparecer erro de "php/serve.php", é porque sobrou um index.php antigo.
+Apague a pasta inteira e extraia de novo.
+
+
+ARMAZENAMENTO MYSQL (ATUALIZADO)
+-------------------------------
+O MySQL agora é o armazenamento principal. Inicie Apache e MySQL no XAMPP.
+A configuração padrão usa host 127.0.0.1, porta 3306, usuário root e senha vazia.
+Se sua instalação tiver outra senha, ajuste TN_DB_PASS em includes/config.php.
+
+Na primeira requisição, o sistema cria automaticamente o banco 'ticketnow',
+a tabela 'tn_json_store' e importa os arquivos JSON existentes em /data.
+A importação é idempotente: registros já presentes no MySQL não são substituídos.
+Os arquivos JSON originais permanecem no diretório /data como cópia de segurança.
+
+Requisitos: PHP 8.0+ com PDO e pdo_mysql habilitados. Se ocorrer erro de conexão,
+confira as extensões no php.ini e veja o log de erros do Apache no XAMPP.
+O sistema não alterna silenciosamente para JSON se o MySQL estiver indisponível,
+para evitar que gravações sejam divididas entre dois armazenamentos diferentes.

@@ -1,0 +1,4 @@
+<?php
+// TicketNow - arquivo PHP
+?>
+<!doctype html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Verificar ingresso - TicketNow</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="cookies.css"><script src="cookies.js" defer></script></head><body><main class="page"><header class="header"><a href="index.php"><img class="logo" src="https://i.imgur.com/0fHau9X.png" alt="TicketNow"></a><nav class="nav"><a href="index.php">Eventos</a><a href="suporte.php">Suporte</a></nav></header><div class="content tn-validation-content"><a href="index.php" class="back">←</a><section class="form-card ticket-validation-card" id="validationResult"><h1>Verificação de ingresso</h1><p>Consultando a validade no servidor...</p></section></div></main><script src="script.js"></script><script src="ticket-validation.js"></script></body></html>

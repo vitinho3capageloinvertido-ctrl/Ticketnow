@@ -1,0 +1,2130 @@
+[
+  {
+    "id": 5,
+    "nome": "Mc Kelvinho",
+    "data": "04 DEZ",
+    "dataEvento": "2026-12-04",
+    "local": "Honey Club - São José Dos Campos",
+    "descricao": "Mc Kelvinho. Garanta seu ingresso para uma experiência especial em Honey Club - São José Dos Campos, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 49.9,
+    "classificacao": "+18",
+    "duracao": "7 horas",
+    "abertura": "22:00",
+    "img": "/uploads/028f237fd12be14f5054b76228d2.png",
+    "maps": "https://www.google.com/maps/place/honey+club/data=!4m2!3m1!1s0x94cc4b615a9ba08f:0x161c5e822fe86da1?sa=X&ved=1t:242&ictx=111",
+    "setores": {
+      "PISTA": 49.9,
+      "VIP INTENSE": 59.9,
+      "CAMAROTE": 89.9
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Funk"
+    ],
+    "status": "active",
+    "criadoEm": "2026-11-10T14:43:41.838Z",
+    "atualizadoEm": "2026-11-10T14:45:30.328Z",
+    "categoria": "Funk"
+  },
+  {
+    "id": 6,
+    "nome": "MC IG — Ao Vivo",
+    "categoria": "Funk",
+    "data": "20 FEV",
+    "dataEvento": "2026-02-20",
+    "local": "Casa de Shows Estação - Rio de Janeiro, RJ",
+    "mapAddress": "Casa de Shows Estação, Rio de Janeiro, RJ",
+    "descricao": "MC IG — Ao Vivo. Garanta seu ingresso para uma experiência especial em Casa de Shows Estação - Rio de Janeiro, RJ, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 59.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "22:00",
+    "img": "/uploads/demo/evento-6.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Rio+de+Janeiro+RJ",
+    "setores": {
+      "PISTA": 59.9,
+      "VIP INTENSE": 89.85,
+      "CAMAROTE": 119.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Funk"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 7,
+    "nome": "Zé Vaqueiro | Tour Especial",
+    "categoria": "Forró",
+    "data": "18 MAR",
+    "dataEvento": "2026-03-18",
+    "local": "Estação Cultural - Taubaté, SP",
+    "mapAddress": "Estação Cultural, Taubaté, SP",
+    "descricao": "Zé Vaqueiro | Tour Especial. Garanta seu ingresso para uma experiência especial em Estação Cultural - Taubaté, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 129.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "22:00",
+    "img": "/uploads/demo/evento-7.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Taubaté+SP",
+    "setores": {
+      "PISTA": 129.9,
+      "VIP INTENSE": 194.85,
+      "CAMAROTE": 259.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Forró"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 8,
+    "nome": "Noite de Funk com MC Lele JP",
+    "categoria": "Funk",
+    "data": "27 NOV",
+    "dataEvento": "2026-11-27",
+    "local": "Arena Central - Brasília, DF",
+    "mapAddress": "Arena Central, Brasília, DF",
+    "descricao": "Noite de Funk com MC Lele JP. Garanta seu ingresso para uma experiência especial em Arena Central - Brasília, DF, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 69.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "21:00",
+    "img": "/uploads/demo/evento-8.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Brasília+DF",
+    "setores": {
+      "PISTA": 69.9,
+      "VIP INTENSE": 104.85,
+      "CAMAROTE": 139.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Funk"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 9,
+    "nome": "Jota Quest — Experience",
+    "categoria": "Rock",
+    "data": "09 MAI",
+    "dataEvento": "2026-05-09",
+    "local": "Pavilhão das Artes - Belo Horizonte, MG",
+    "mapAddress": "Pavilhão das Artes, Belo Horizonte, MG",
+    "descricao": "Jota Quest — Experience. Garanta seu ingresso para uma experiência especial em Pavilhão das Artes - Belo Horizonte, MG, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 119.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "22:00",
+    "img": "/uploads/demo/evento-9.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Belo+Horizonte+MG",
+    "setores": {
+      "PISTA": 119.9,
+      "VIP INTENSE": 179.85,
+      "CAMAROTE": 239.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Rock"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 10,
+    "nome": "Capital Inicial — Ao Vivo",
+    "categoria": "Rock",
+    "data": "04 JUN",
+    "dataEvento": "2026-06-04",
+    "local": "Arena das Luzes - Sorocaba, SP",
+    "mapAddress": "Arena das Luzes, Sorocaba, SP",
+    "descricao": "Capital Inicial — Ao Vivo. Garanta seu ingresso para uma experiência especial em Arena das Luzes - Sorocaba, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 179.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "20:00",
+    "img": "/uploads/demo/evento-10.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Sorocaba+SP",
+    "setores": {
+      "PISTA": 179.9,
+      "VIP INTENSE": 269.85,
+      "CAMAROTE": 359.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Rock"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 11,
+    "nome": "MC Livinho | Tour Especial",
+    "categoria": "Funk",
+    "data": "30 JUN",
+    "dataEvento": "2026-06-30",
+    "local": "Espaço Aurora - São José dos Campos, SP",
+    "mapAddress": "Espaço Aurora, São José dos Campos, SP",
+    "descricao": "MC Livinho | Tour Especial. Garanta seu ingresso para uma experiência especial em Espaço Aurora - São José dos Campos, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 59.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "19:00",
+    "img": "/uploads/demo/evento-11.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=São+José+dos+Campos+SP",
+    "setores": {
+      "PISTA": 59.9,
+      "VIP INTENSE": 89.85,
+      "CAMAROTE": 119.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Funk"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 12,
+    "nome": "Noite de Pagode com Dilsinho",
+    "categoria": "Pagode",
+    "data": "26 JUL",
+    "dataEvento": "2026-07-26",
+    "local": "Espaço Via Norte - Curitiba, PR",
+    "mapAddress": "Espaço Via Norte, Curitiba, PR",
+    "descricao": "Noite de Pagode com Dilsinho. Garanta seu ingresso para uma experiência especial em Espaço Via Norte - Curitiba, PR, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 129.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "18:00",
+    "img": "/uploads/demo/evento-12.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Curitiba+PR",
+    "setores": {
+      "PISTA": 129.9,
+      "VIP INTENSE": 194.85,
+      "CAMAROTE": 259.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Pagode"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 13,
+    "nome": "Ivete Sangalo — Experience",
+    "categoria": "Pop",
+    "data": "21 AGO",
+    "dataEvento": "2026-08-21",
+    "local": "Teatro do Vale - São José dos Campos, SP",
+    "mapAddress": "Teatro do Vale, São José dos Campos, SP",
+    "descricao": "Ivete Sangalo — Experience. Garanta seu ingresso para uma experiência especial em Teatro do Vale - São José dos Campos, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 59.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "19:00",
+    "img": "/uploads/demo/evento-13.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=São+José+dos+Campos+SP",
+    "setores": {
+      "PISTA": 59.9,
+      "VIP INTENSE": 89.85,
+      "CAMAROTE": 119.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Pop"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 14,
+    "nome": "Orochi — Ao Vivo",
+    "categoria": "Rap e Trap",
+    "data": "16 SET",
+    "dataEvento": "2026-09-16",
+    "local": "Arena Jardim - São Paulo, SP",
+    "mapAddress": "Arena Jardim, São Paulo, SP",
+    "descricao": "Orochi — Ao Vivo. Garanta seu ingresso para uma experiência especial em Arena Jardim - São Paulo, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 59.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "20:00",
+    "img": "/uploads/demo/evento-14.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=São+Paulo+SP",
+    "setores": {
+      "PISTA": 59.9,
+      "VIP INTENSE": 89.85,
+      "CAMAROTE": 119.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Rap e Trap"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 15,
+    "nome": "Jão | Tour Especial",
+    "categoria": "Pop",
+    "data": "12 OUT",
+    "dataEvento": "2026-10-12",
+    "local": "Arena Atlântica - Santos, SP",
+    "mapAddress": "Arena Atlântica, Santos, SP",
+    "descricao": "Jão | Tour Especial. Garanta seu ingresso para uma experiência especial em Arena Atlântica - Santos, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 129.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "21:00",
+    "img": "/uploads/demo/evento-15.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Santos+SP",
+    "setores": {
+      "PISTA": 129.9,
+      "VIP INTENSE": 194.85,
+      "CAMAROTE": 259.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Pop"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 16,
+    "nome": "Noite de Forró com Tarcísio do Acordeon",
+    "categoria": "Forró",
+    "data": "13 ABR",
+    "dataEvento": "2026-04-13",
+    "local": "Espaço Vila Nova - São Paulo, SP",
+    "mapAddress": "Espaço Vila Nova, São Paulo, SP",
+    "descricao": "Noite de Forró com Tarcísio do Acordeon. Garanta seu ingresso para uma experiência especial em Espaço Vila Nova - São Paulo, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 149.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "18:00",
+    "img": "/uploads/demo/evento-16.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=São+Paulo+SP",
+    "setores": {
+      "PISTA": 149.9,
+      "VIP INTENSE": 224.85,
+      "CAMAROTE": 299.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Forró"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 17,
+    "nome": "Matuê — Experience",
+    "categoria": "Rap e Trap",
+    "data": "04 DEZ",
+    "dataEvento": "2026-12-04",
+    "local": "Centro de Eventos Horizonte - Campinas, SP",
+    "mapAddress": "Centro de Eventos Horizonte, Campinas, SP",
+    "descricao": "Matuê — Experience. Garanta seu ingresso para uma experiência especial em Centro de Eventos Horizonte - Campinas, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 45,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "21:00",
+    "img": "/uploads/demo/evento-17.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Campinas+SP",
+    "setores": {
+      "PISTA": 45,
+      "VIP INTENSE": 67.5,
+      "CAMAROTE": 90
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Rap e Trap"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 18,
+    "nome": "Leonardo — Ao Vivo",
+    "categoria": "Sertanejo",
+    "data": "11 DEZ",
+    "dataEvento": "2026-12-11",
+    "local": "Palco Imperial - Ribeirão Preto, SP",
+    "mapAddress": "Palco Imperial, Ribeirão Preto, SP",
+    "descricao": "Leonardo — Ao Vivo. Garanta seu ingresso para uma experiência especial em Palco Imperial - Ribeirão Preto, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 179.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "22:00",
+    "img": "/uploads/demo/evento-18.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Ribeirão+Preto+SP",
+    "setores": {
+      "PISTA": 179.9,
+      "VIP INTENSE": 269.85,
+      "CAMAROTE": 359.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Sertanejo"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 19,
+    "nome": "Péricles | Tour Especial",
+    "categoria": "Pagode",
+    "data": "18 DEZ",
+    "dataEvento": "2026-12-18",
+    "local": "Pátio Musical - Florianópolis, SC",
+    "mapAddress": "Pátio Musical, Florianópolis, SC",
+    "descricao": "Péricles | Tour Especial. Garanta seu ingresso para uma experiência especial em Pátio Musical - Florianópolis, SC, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 179.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "19:00",
+    "img": "/uploads/demo/evento-19.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Florianópolis+SC",
+    "setores": {
+      "PISTA": 179.9,
+      "VIP INTENSE": 269.85,
+      "CAMAROTE": 359.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Pagode"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 20,
+    "nome": "Noite de Eletrônica com Mochakk",
+    "categoria": "Eletrônica",
+    "data": "25 DEZ",
+    "dataEvento": "2026-12-25",
+    "local": "Casa de Shows Estação - Rio de Janeiro, RJ",
+    "mapAddress": "Casa de Shows Estação, Rio de Janeiro, RJ",
+    "descricao": "Noite de Eletrônica com Mochakk. Garanta seu ingresso para uma experiência especial em Casa de Shows Estação - Rio de Janeiro, RJ, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 45,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "21:00",
+    "img": "/uploads/demo/evento-20.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Rio+de+Janeiro+RJ",
+    "setores": {
+      "PISTA": 45,
+      "VIP INTENSE": 67.5,
+      "CAMAROTE": 90
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Eletrônica"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 21,
+    "nome": "João Gomes — Experience",
+    "categoria": "Forró",
+    "data": "01 JAN",
+    "dataEvento": "2027-01-01",
+    "local": "Estação Cultural - Taubaté, SP",
+    "mapAddress": "Estação Cultural, Taubaté, SP",
+    "descricao": "João Gomes — Experience. Garanta seu ingresso para uma experiência especial em Estação Cultural - Taubaté, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 79.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "18:00",
+    "img": "/uploads/demo/evento-21.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Taubaté+SP",
+    "setores": {
+      "PISTA": 79.9,
+      "VIP INTENSE": 119.85,
+      "CAMAROTE": 159.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Forró"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 22,
+    "nome": "NX Zero — Ao Vivo",
+    "categoria": "Rock",
+    "data": "08 JAN",
+    "dataEvento": "2027-01-08",
+    "local": "Arena Central - Brasília, DF",
+    "mapAddress": "Arena Central, Brasília, DF",
+    "descricao": "NX Zero — Ao Vivo. Garanta seu ingresso para uma experiência especial em Arena Central - Brasília, DF, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 129.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "18:00",
+    "img": "/uploads/demo/evento-22.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Brasília+DF",
+    "setores": {
+      "PISTA": 129.9,
+      "VIP INTENSE": 194.85,
+      "CAMAROTE": 259.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Rock"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 23,
+    "nome": "Thiaguinho | Tour Especial",
+    "categoria": "Pagode",
+    "data": "15 JAN",
+    "dataEvento": "2027-01-15",
+    "local": "Pavilhão das Artes - Belo Horizonte, MG",
+    "mapAddress": "Pavilhão das Artes, Belo Horizonte, MG",
+    "descricao": "Thiaguinho | Tour Especial. Garanta seu ingresso para uma experiência especial em Pavilhão das Artes - Belo Horizonte, MG, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 89.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "18:00",
+    "img": "/uploads/demo/evento-23.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Belo+Horizonte+MG",
+    "setores": {
+      "PISTA": 89.9,
+      "VIP INTENSE": 134.85,
+      "CAMAROTE": 179.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Pagode"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 24,
+    "nome": "Noite de Sertanejo com Bruno & Marrone",
+    "categoria": "Sertanejo",
+    "data": "22 JAN",
+    "dataEvento": "2027-01-22",
+    "local": "Arena das Luzes - Sorocaba, SP",
+    "mapAddress": "Arena das Luzes, Sorocaba, SP",
+    "descricao": "Noite de Sertanejo com Bruno & Marrone. Garanta seu ingresso para uma experiência especial em Arena das Luzes - Sorocaba, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 179.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "18:00",
+    "img": "/uploads/demo/evento-24.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Sorocaba+SP",
+    "setores": {
+      "PISTA": 179.9,
+      "VIP INTENSE": 269.85,
+      "CAMAROTE": 359.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Sertanejo"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 25,
+    "nome": "Zé Neto & Cristiano — Experience",
+    "categoria": "Sertanejo",
+    "data": "29 JAN",
+    "dataEvento": "2027-01-29",
+    "local": "Espaço Aurora - São José dos Campos, SP",
+    "mapAddress": "Espaço Aurora, São José dos Campos, SP",
+    "descricao": "Zé Neto & Cristiano — Experience. Garanta seu ingresso para uma experiência especial em Espaço Aurora - São José dos Campos, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 129.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "20:00",
+    "img": "/uploads/demo/evento-25.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=São+José+dos+Campos+SP",
+    "setores": {
+      "PISTA": 129.9,
+      "VIP INTENSE": 194.85,
+      "CAMAROTE": 259.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Sertanejo"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 26,
+    "nome": "Zeca Pagodinho — Ao Vivo",
+    "categoria": "Samba",
+    "data": "05 FEV",
+    "dataEvento": "2027-02-05",
+    "local": "Espaço Via Norte - Curitiba, PR",
+    "mapAddress": "Espaço Via Norte, Curitiba, PR",
+    "descricao": "Zeca Pagodinho — Ao Vivo. Garanta seu ingresso para uma experiência especial em Espaço Via Norte - Curitiba, PR, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 89.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "18:00",
+    "img": "/uploads/demo/evento-26.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Curitiba+PR",
+    "setores": {
+      "PISTA": 89.9,
+      "VIP INTENSE": 134.85,
+      "CAMAROTE": 179.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Samba"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 27,
+    "nome": "MC Hariel | Tour Especial",
+    "categoria": "Funk",
+    "data": "12 FEV",
+    "dataEvento": "2027-02-12",
+    "local": "Teatro do Vale - São José dos Campos, SP",
+    "mapAddress": "Teatro do Vale, São José dos Campos, SP",
+    "descricao": "MC Hariel | Tour Especial. Garanta seu ingresso para uma experiência especial em Teatro do Vale - São José dos Campos, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 99.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "20:00",
+    "img": "/uploads/demo/evento-27.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=São+José+dos+Campos+SP",
+    "setores": {
+      "PISTA": 99.9,
+      "VIP INTENSE": 149.85,
+      "CAMAROTE": 199.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Funk"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 28,
+    "nome": "Noite de Eletrônica com Dubdogz",
+    "categoria": "Eletrônica",
+    "data": "19 FEV",
+    "dataEvento": "2027-02-19",
+    "local": "Arena Jardim - São Paulo, SP",
+    "mapAddress": "Arena Jardim, São Paulo, SP",
+    "descricao": "Noite de Eletrônica com Dubdogz. Garanta seu ingresso para uma experiência especial em Arena Jardim - São Paulo, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 119.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "21:00",
+    "img": "/uploads/demo/evento-28.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=São+Paulo+SP",
+    "setores": {
+      "PISTA": 119.9,
+      "VIP INTENSE": 179.85,
+      "CAMAROTE": 239.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Eletrônica"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 29,
+    "nome": "Ferrugem — Experience",
+    "categoria": "Pagode",
+    "data": "26 FEV",
+    "dataEvento": "2027-02-26",
+    "local": "Arena Atlântica - Santos, SP",
+    "mapAddress": "Arena Atlântica, Santos, SP",
+    "descricao": "Ferrugem — Experience. Garanta seu ingresso para uma experiência especial em Arena Atlântica - Santos, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 129.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "19:00",
+    "img": "/uploads/demo/evento-29.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Santos+SP",
+    "setores": {
+      "PISTA": 129.9,
+      "VIP INTENSE": 194.85,
+      "CAMAROTE": 259.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Pagode"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 30,
+    "nome": "Filipe Ret — Ao Vivo",
+    "categoria": "Rap e Trap",
+    "data": "05 MAR",
+    "dataEvento": "2027-03-05",
+    "local": "Espaço Vila Nova - São Paulo, SP",
+    "mapAddress": "Espaço Vila Nova, São Paulo, SP",
+    "descricao": "Filipe Ret — Ao Vivo. Garanta seu ingresso para uma experiência especial em Espaço Vila Nova - São Paulo, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 79.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "19:00",
+    "img": "/uploads/demo/evento-30.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=São+Paulo+SP",
+    "setores": {
+      "PISTA": 79.9,
+      "VIP INTENSE": 119.85,
+      "CAMAROTE": 159.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Rap e Trap"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 31,
+    "nome": "Nattan | Tour Especial",
+    "categoria": "Forró",
+    "data": "12 MAR",
+    "dataEvento": "2027-03-12",
+    "local": "Centro de Eventos Horizonte - Campinas, SP",
+    "mapAddress": "Centro de Eventos Horizonte, Campinas, SP",
+    "descricao": "Nattan | Tour Especial. Garanta seu ingresso para uma experiência especial em Centro de Eventos Horizonte - Campinas, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 149.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "21:00",
+    "img": "/uploads/demo/evento-31.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Campinas+SP",
+    "setores": {
+      "PISTA": 149.9,
+      "VIP INTENSE": 224.85,
+      "CAMAROTE": 299.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Forró"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 32,
+    "nome": "Noite de Pop com Ludmilla",
+    "categoria": "Pop",
+    "data": "19 MAR",
+    "dataEvento": "2027-03-19",
+    "local": "Palco Imperial - Ribeirão Preto, SP",
+    "mapAddress": "Palco Imperial, Ribeirão Preto, SP",
+    "descricao": "Noite de Pop com Ludmilla. Garanta seu ingresso para uma experiência especial em Palco Imperial - Ribeirão Preto, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 179.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "21:00",
+    "img": "/uploads/demo/evento-32.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Ribeirão+Preto+SP",
+    "setores": {
+      "PISTA": 179.9,
+      "VIP INTENSE": 269.85,
+      "CAMAROTE": 359.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Pop"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 33,
+    "nome": "Alok — Experience",
+    "categoria": "Eletrônica",
+    "data": "26 MAR",
+    "dataEvento": "2027-03-26",
+    "local": "Pátio Musical - Florianópolis, SC",
+    "mapAddress": "Pátio Musical, Florianópolis, SC",
+    "descricao": "Alok — Experience. Garanta seu ingresso para uma experiência especial em Pátio Musical - Florianópolis, SC, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 79.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "21:00",
+    "img": "/uploads/demo/evento-33.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Florianópolis+SC",
+    "setores": {
+      "PISTA": 79.9,
+      "VIP INTENSE": 119.85,
+      "CAMAROTE": 159.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Eletrônica"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 34,
+    "nome": "Gustavo Mioto — Ao Vivo",
+    "categoria": "Sertanejo",
+    "data": "02 ABR",
+    "dataEvento": "2027-04-02",
+    "local": "Casa de Shows Estação - Rio de Janeiro, RJ",
+    "mapAddress": "Casa de Shows Estação, Rio de Janeiro, RJ",
+    "descricao": "Gustavo Mioto — Ao Vivo. Garanta seu ingresso para uma experiência especial em Casa de Shows Estação - Rio de Janeiro, RJ, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 45,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "19:00",
+    "img": "/uploads/demo/evento-34.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Rio+de+Janeiro+RJ",
+    "setores": {
+      "PISTA": 45,
+      "VIP INTENSE": 67.5,
+      "CAMAROTE": 90
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Sertanejo"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 35,
+    "nome": "Wesley Safadão | Tour Especial",
+    "categoria": "Forró",
+    "data": "09 ABR",
+    "dataEvento": "2027-04-09",
+    "local": "Estação Cultural - Taubaté, SP",
+    "mapAddress": "Estação Cultural, Taubaté, SP",
+    "descricao": "Wesley Safadão | Tour Especial. Garanta seu ingresso para uma experiência especial em Estação Cultural - Taubaté, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 89.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "19:00",
+    "img": "/uploads/demo/evento-35.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Taubaté+SP",
+    "setores": {
+      "PISTA": 89.9,
+      "VIP INTENSE": 134.85,
+      "CAMAROTE": 179.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Forró"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 36,
+    "nome": "Noite de Eletrônica com Cat Dealers",
+    "categoria": "Eletrônica",
+    "data": "16 ABR",
+    "dataEvento": "2027-04-16",
+    "local": "Arena Central - Brasília, DF",
+    "mapAddress": "Arena Central, Brasília, DF",
+    "descricao": "Noite de Eletrônica com Cat Dealers. Garanta seu ingresso para uma experiência especial em Arena Central - Brasília, DF, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 149.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "20:00",
+    "img": "/uploads/demo/evento-36.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Brasília+DF",
+    "setores": {
+      "PISTA": 149.9,
+      "VIP INTENSE": 224.85,
+      "CAMAROTE": 299.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Eletrônica"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 37,
+    "nome": "Maiara & Maraisa — Experience",
+    "categoria": "Sertanejo",
+    "data": "23 ABR",
+    "dataEvento": "2027-04-23",
+    "local": "Pavilhão das Artes - Belo Horizonte, MG",
+    "mapAddress": "Pavilhão das Artes, Belo Horizonte, MG",
+    "descricao": "Maiara & Maraisa — Experience. Garanta seu ingresso para uma experiência especial em Pavilhão das Artes - Belo Horizonte, MG, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 179.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "22:00",
+    "img": "/uploads/demo/evento-37.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Belo+Horizonte+MG",
+    "setores": {
+      "PISTA": 179.9,
+      "VIP INTENSE": 269.85,
+      "CAMAROTE": 359.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Sertanejo"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 38,
+    "nome": "MC PH — Ao Vivo",
+    "categoria": "Funk",
+    "data": "30 ABR",
+    "dataEvento": "2027-04-30",
+    "local": "Arena das Luzes - Sorocaba, SP",
+    "mapAddress": "Arena das Luzes, Sorocaba, SP",
+    "descricao": "MC PH — Ao Vivo. Garanta seu ingresso para uma experiência especial em Arena das Luzes - Sorocaba, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 79.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "19:00",
+    "img": "/uploads/demo/evento-38.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Sorocaba+SP",
+    "setores": {
+      "PISTA": 79.9,
+      "VIP INTENSE": 119.85,
+      "CAMAROTE": 159.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Funk"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 39,
+    "nome": "Mumuzinho | Tour Especial",
+    "categoria": "Pagode",
+    "data": "07 MAI",
+    "dataEvento": "2027-05-07",
+    "local": "Espaço Aurora - São José dos Campos, SP",
+    "mapAddress": "Espaço Aurora, São José dos Campos, SP",
+    "descricao": "Mumuzinho | Tour Especial. Garanta seu ingresso para uma experiência especial em Espaço Aurora - São José dos Campos, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 129.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "19:00",
+    "img": "/uploads/demo/evento-39.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=São+José+dos+Campos+SP",
+    "setores": {
+      "PISTA": 129.9,
+      "VIP INTENSE": 194.85,
+      "CAMAROTE": 259.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Pagode"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 40,
+    "nome": "Noite de Pop com Gloria Groove",
+    "categoria": "Pop",
+    "data": "14 MAI",
+    "dataEvento": "2027-05-14",
+    "local": "Espaço Via Norte - Curitiba, PR",
+    "mapAddress": "Espaço Via Norte, Curitiba, PR",
+    "descricao": "Noite de Pop com Gloria Groove. Garanta seu ingresso para uma experiência especial em Espaço Via Norte - Curitiba, PR, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 129.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "22:00",
+    "img": "/uploads/demo/evento-40.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Curitiba+PR",
+    "setores": {
+      "PISTA": 129.9,
+      "VIP INTENSE": 194.85,
+      "CAMAROTE": 259.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Pop"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 41,
+    "nome": "Pitty — Experience",
+    "categoria": "Rock",
+    "data": "21 MAI",
+    "dataEvento": "2027-05-21",
+    "local": "Teatro do Vale - São José dos Campos, SP",
+    "mapAddress": "Teatro do Vale, São José dos Campos, SP",
+    "descricao": "Pitty — Experience. Garanta seu ingresso para uma experiência especial em Teatro do Vale - São José dos Campos, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 79.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "20:00",
+    "img": "/uploads/demo/evento-41.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=São+José+dos+Campos+SP",
+    "setores": {
+      "PISTA": 79.9,
+      "VIP INTENSE": 119.85,
+      "CAMAROTE": 159.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Rock"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 42,
+    "nome": "WIU — Ao Vivo",
+    "categoria": "Rap e Trap",
+    "data": "28 MAI",
+    "dataEvento": "2027-05-28",
+    "local": "Arena Jardim - São Paulo, SP",
+    "mapAddress": "Arena Jardim, São Paulo, SP",
+    "descricao": "WIU — Ao Vivo. Garanta seu ingresso para uma experiência especial em Arena Jardim - São Paulo, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 89.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "21:00",
+    "img": "/uploads/demo/evento-42.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=São+Paulo+SP",
+    "setores": {
+      "PISTA": 89.9,
+      "VIP INTENSE": 134.85,
+      "CAMAROTE": 179.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Rap e Trap"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 43,
+    "nome": "MC Paiva | Tour Especial",
+    "categoria": "Funk",
+    "data": "04 JUN",
+    "dataEvento": "2027-06-04",
+    "local": "Arena Atlântica - Santos, SP",
+    "mapAddress": "Arena Atlântica, Santos, SP",
+    "descricao": "MC Paiva | Tour Especial. Garanta seu ingresso para uma experiência especial em Arena Atlântica - Santos, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 69.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "22:00",
+    "img": "/uploads/demo/evento-43.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Santos+SP",
+    "setores": {
+      "PISTA": 69.9,
+      "VIP INTENSE": 104.85,
+      "CAMAROTE": 139.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Funk"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 44,
+    "nome": "Noite de Pagode com Turma do Pagode",
+    "categoria": "Pagode",
+    "data": "11 JUN",
+    "dataEvento": "2027-06-11",
+    "local": "Espaço Vila Nova - São Paulo, SP",
+    "mapAddress": "Espaço Vila Nova, São Paulo, SP",
+    "descricao": "Noite de Pagode com Turma do Pagode. Garanta seu ingresso para uma experiência especial em Espaço Vila Nova - São Paulo, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 59.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "21:00",
+    "img": "/uploads/demo/evento-44.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=São+Paulo+SP",
+    "setores": {
+      "PISTA": 59.9,
+      "VIP INTENSE": 89.85,
+      "CAMAROTE": 119.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Pagode"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 45,
+    "nome": "MC Cabelinho — Experience",
+    "categoria": "Funk",
+    "data": "18 JUN",
+    "dataEvento": "2027-06-18",
+    "local": "Centro de Eventos Horizonte - Campinas, SP",
+    "mapAddress": "Centro de Eventos Horizonte, Campinas, SP",
+    "descricao": "MC Cabelinho — Experience. Garanta seu ingresso para uma experiência especial em Centro de Eventos Horizonte - Campinas, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 45,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "19:00",
+    "img": "/uploads/demo/evento-45.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Campinas+SP",
+    "setores": {
+      "PISTA": 45,
+      "VIP INTENSE": 67.5,
+      "CAMAROTE": 90
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Funk"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 46,
+    "nome": "Jorge & Mateus — Ao Vivo",
+    "categoria": "Sertanejo",
+    "data": "25 JUN",
+    "dataEvento": "2027-06-25",
+    "local": "Palco Imperial - Ribeirão Preto, SP",
+    "mapAddress": "Palco Imperial, Ribeirão Preto, SP",
+    "descricao": "Jorge & Mateus — Ao Vivo. Garanta seu ingresso para uma experiência especial em Palco Imperial - Ribeirão Preto, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 129.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "21:00",
+    "img": "/uploads/demo/evento-46.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Ribeirão+Preto+SP",
+    "setores": {
+      "PISTA": 129.9,
+      "VIP INTENSE": 194.85,
+      "CAMAROTE": 259.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Sertanejo"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 47,
+    "nome": "Xand Avião | Tour Especial",
+    "categoria": "Forró",
+    "data": "02 JUL",
+    "dataEvento": "2027-07-02",
+    "local": "Pátio Musical - Florianópolis, SC",
+    "mapAddress": "Pátio Musical, Florianópolis, SC",
+    "descricao": "Xand Avião | Tour Especial. Garanta seu ingresso para uma experiência especial em Pátio Musical - Florianópolis, SC, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 69.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "19:00",
+    "img": "/uploads/demo/evento-47.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Florianópolis+SC",
+    "setores": {
+      "PISTA": 69.9,
+      "VIP INTENSE": 104.85,
+      "CAMAROTE": 139.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Forró"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 48,
+    "nome": "Noite de Rap e Trap com BK",
+    "categoria": "Rap e Trap",
+    "data": "09 JUL",
+    "dataEvento": "2027-07-09",
+    "local": "Casa de Shows Estação - Rio de Janeiro, RJ",
+    "mapAddress": "Casa de Shows Estação, Rio de Janeiro, RJ",
+    "descricao": "Noite de Rap e Trap com BK. Garanta seu ingresso para uma experiência especial em Casa de Shows Estação - Rio de Janeiro, RJ, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 179.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "20:00",
+    "img": "/uploads/demo/evento-48.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Rio+de+Janeiro+RJ",
+    "setores": {
+      "PISTA": 179.9,
+      "VIP INTENSE": 269.85,
+      "CAMAROTE": 359.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Rap e Trap"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 49,
+    "nome": "Alcione — Experience",
+    "categoria": "Samba",
+    "data": "16 JUL",
+    "dataEvento": "2027-07-16",
+    "local": "Estação Cultural - Taubaté, SP",
+    "mapAddress": "Estação Cultural, Taubaté, SP",
+    "descricao": "Alcione — Experience. Garanta seu ingresso para uma experiência especial em Estação Cultural - Taubaté, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 79.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "19:00",
+    "img": "/uploads/demo/evento-49.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Taubaté+SP",
+    "setores": {
+      "PISTA": 79.9,
+      "VIP INTENSE": 119.85,
+      "CAMAROTE": 159.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Samba"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 50,
+    "nome": "MC Ryan SP — Ao Vivo",
+    "categoria": "Funk",
+    "data": "23 JUL",
+    "dataEvento": "2027-07-23",
+    "local": "Arena Central - Brasília, DF",
+    "mapAddress": "Arena Central, Brasília, DF",
+    "descricao": "MC Ryan SP — Ao Vivo. Garanta seu ingresso para uma experiência especial em Arena Central - Brasília, DF, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 59.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "20:00",
+    "img": "/uploads/demo/evento-50.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Brasília+DF",
+    "setores": {
+      "PISTA": 59.9,
+      "VIP INTENSE": 89.85,
+      "CAMAROTE": 119.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Funk"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 51,
+    "nome": "MC Don Juan | Tour Especial",
+    "categoria": "Funk",
+    "data": "30 JUL",
+    "dataEvento": "2027-07-30",
+    "local": "Pavilhão das Artes - Belo Horizonte, MG",
+    "mapAddress": "Pavilhão das Artes, Belo Horizonte, MG",
+    "descricao": "MC Don Juan | Tour Especial. Garanta seu ingresso para uma experiência especial em Pavilhão das Artes - Belo Horizonte, MG, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 89.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "18:00",
+    "img": "/uploads/demo/evento-51.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Belo+Horizonte+MG",
+    "setores": {
+      "PISTA": 89.9,
+      "VIP INTENSE": 134.85,
+      "CAMAROTE": 179.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Funk"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 52,
+    "nome": "Noite de Pop com Anitta",
+    "categoria": "Pop",
+    "data": "06 AGO",
+    "dataEvento": "2027-08-06",
+    "local": "Arena das Luzes - Sorocaba, SP",
+    "mapAddress": "Arena das Luzes, Sorocaba, SP",
+    "descricao": "Noite de Pop com Anitta. Garanta seu ingresso para uma experiência especial em Arena das Luzes - Sorocaba, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 129.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "22:00",
+    "img": "/uploads/demo/evento-52.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Sorocaba+SP",
+    "setores": {
+      "PISTA": 129.9,
+      "VIP INTENSE": 194.85,
+      "CAMAROTE": 259.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Pop"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 53,
+    "nome": "Veigh — Experience",
+    "categoria": "Rap e Trap",
+    "data": "13 AGO",
+    "dataEvento": "2027-08-13",
+    "local": "Espaço Aurora - São José dos Campos, SP",
+    "mapAddress": "Espaço Aurora, São José dos Campos, SP",
+    "descricao": "Veigh — Experience. Garanta seu ingresso para uma experiência especial em Espaço Aurora - São José dos Campos, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 129.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "21:00",
+    "img": "/uploads/demo/evento-53.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=São+José+dos+Campos+SP",
+    "setores": {
+      "PISTA": 129.9,
+      "VIP INTENSE": 194.85,
+      "CAMAROTE": 259.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Rap e Trap"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 54,
+    "nome": "Martinho da Vila — Ao Vivo",
+    "categoria": "Samba",
+    "data": "20 AGO",
+    "dataEvento": "2027-08-20",
+    "local": "Espaço Via Norte - Curitiba, PR",
+    "mapAddress": "Espaço Via Norte, Curitiba, PR",
+    "descricao": "Martinho da Vila — Ao Vivo. Garanta seu ingresso para uma experiência especial em Espaço Via Norte - Curitiba, PR, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 179.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "22:00",
+    "img": "/uploads/demo/evento-54.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Curitiba+PR",
+    "setores": {
+      "PISTA": 179.9,
+      "VIP INTENSE": 269.85,
+      "CAMAROTE": 359.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Samba"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 55,
+    "nome": "Belo | Tour Especial",
+    "categoria": "Pagode",
+    "data": "27 AGO",
+    "dataEvento": "2027-08-27",
+    "local": "Teatro do Vale - São José dos Campos, SP",
+    "mapAddress": "Teatro do Vale, São José dos Campos, SP",
+    "descricao": "Belo | Tour Especial. Garanta seu ingresso para uma experiência especial em Teatro do Vale - São José dos Campos, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 69.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "18:00",
+    "img": "/uploads/demo/evento-55.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=São+José+dos+Campos+SP",
+    "setores": {
+      "PISTA": 69.9,
+      "VIP INTENSE": 104.85,
+      "CAMAROTE": 139.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Pagode"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 56,
+    "nome": "Noite de Funk com MC Daniel",
+    "categoria": "Funk",
+    "data": "03 SET",
+    "dataEvento": "2027-09-03",
+    "local": "Arena Jardim - São Paulo, SP",
+    "mapAddress": "Arena Jardim, São Paulo, SP",
+    "descricao": "Noite de Funk com MC Daniel. Garanta seu ingresso para uma experiência especial em Arena Jardim - São Paulo, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 89.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "21:00",
+    "img": "/uploads/demo/evento-56.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=São+Paulo+SP",
+    "setores": {
+      "PISTA": 89.9,
+      "VIP INTENSE": 134.85,
+      "CAMAROTE": 179.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Funk"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 57,
+    "nome": "Henrique & Juliano — Experience",
+    "categoria": "Sertanejo",
+    "data": "10 SET",
+    "dataEvento": "2027-09-10",
+    "local": "Arena Atlântica - Santos, SP",
+    "mapAddress": "Arena Atlântica, Santos, SP",
+    "descricao": "Henrique & Juliano — Experience. Garanta seu ingresso para uma experiência especial em Arena Atlântica - Santos, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 79.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "22:00",
+    "img": "/uploads/demo/evento-57.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Santos+SP",
+    "setores": {
+      "PISTA": 79.9,
+      "VIP INTENSE": 119.85,
+      "CAMAROTE": 159.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Sertanejo"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 58,
+    "nome": "IZA — Ao Vivo",
+    "categoria": "Pop",
+    "data": "17 SET",
+    "dataEvento": "2027-09-17",
+    "local": "Espaço Vila Nova - São Paulo, SP",
+    "mapAddress": "Espaço Vila Nova, São Paulo, SP",
+    "descricao": "IZA — Ao Vivo. Garanta seu ingresso para uma experiência especial em Espaço Vila Nova - São Paulo, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 119.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "21:00",
+    "img": "/uploads/demo/evento-58.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=São+Paulo+SP",
+    "setores": {
+      "PISTA": 119.9,
+      "VIP INTENSE": 179.85,
+      "CAMAROTE": 239.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Pop"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 59,
+    "nome": "Ana Castela | Tour Especial",
+    "categoria": "Sertanejo",
+    "data": "24 SET",
+    "dataEvento": "2027-09-24",
+    "local": "Centro de Eventos Horizonte - Campinas, SP",
+    "mapAddress": "Centro de Eventos Horizonte, Campinas, SP",
+    "descricao": "Ana Castela | Tour Especial. Garanta seu ingresso para uma experiência especial em Centro de Eventos Horizonte - Campinas, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 149.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "18:00",
+    "img": "/uploads/demo/evento-59.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Campinas+SP",
+    "setores": {
+      "PISTA": 149.9,
+      "VIP INTENSE": 224.85,
+      "CAMAROTE": 299.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Sertanejo"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 60,
+    "nome": "Noite de Pagode com Sorriso Maroto",
+    "categoria": "Pagode",
+    "data": "01 OUT",
+    "dataEvento": "2027-10-01",
+    "local": "Palco Imperial - Ribeirão Preto, SP",
+    "mapAddress": "Palco Imperial, Ribeirão Preto, SP",
+    "descricao": "Noite de Pagode com Sorriso Maroto. Garanta seu ingresso para uma experiência especial em Palco Imperial - Ribeirão Preto, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 149.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "21:00",
+    "img": "/uploads/demo/evento-60.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Ribeirão+Preto+SP",
+    "setores": {
+      "PISTA": 149.9,
+      "VIP INTENSE": 224.85,
+      "CAMAROTE": 299.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Pagode"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 61,
+    "nome": "Pedro Sampaio — Experience",
+    "categoria": "Pop",
+    "data": "08 OUT",
+    "dataEvento": "2027-10-08",
+    "local": "Pátio Musical - Florianópolis, SC",
+    "mapAddress": "Pátio Musical, Florianópolis, SC",
+    "descricao": "Pedro Sampaio — Experience. Garanta seu ingresso para uma experiência especial em Pátio Musical - Florianópolis, SC, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 89.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "20:00",
+    "img": "/uploads/demo/evento-61.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Florianópolis+SC",
+    "setores": {
+      "PISTA": 89.9,
+      "VIP INTENSE": 134.85,
+      "CAMAROTE": 179.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Pop"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 62,
+    "nome": "Luísa Sonza — Ao Vivo",
+    "categoria": "Pop",
+    "data": "15 OUT",
+    "dataEvento": "2027-10-15",
+    "local": "Casa de Shows Estação - Rio de Janeiro, RJ",
+    "mapAddress": "Casa de Shows Estação, Rio de Janeiro, RJ",
+    "descricao": "Luísa Sonza — Ao Vivo. Garanta seu ingresso para uma experiência especial em Casa de Shows Estação - Rio de Janeiro, RJ, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 59.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "19:00",
+    "img": "/uploads/demo/evento-62.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Rio+de+Janeiro+RJ",
+    "setores": {
+      "PISTA": 59.9,
+      "VIP INTENSE": 89.85,
+      "CAMAROTE": 119.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Pop"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 63,
+    "nome": "Raça Negra | Tour Especial",
+    "categoria": "Pagode",
+    "data": "22 OUT",
+    "dataEvento": "2027-10-22",
+    "local": "Estação Cultural - Taubaté, SP",
+    "mapAddress": "Estação Cultural, Taubaté, SP",
+    "descricao": "Raça Negra | Tour Especial. Garanta seu ingresso para uma experiência especial em Estação Cultural - Taubaté, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 45,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "22:00",
+    "img": "/uploads/demo/evento-63.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Taubaté+SP",
+    "setores": {
+      "PISTA": 45,
+      "VIP INTENSE": 67.5,
+      "CAMAROTE": 90
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Pagode"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 64,
+    "nome": "Noite de Funk com MC Tuto",
+    "categoria": "Funk",
+    "data": "29 OUT",
+    "dataEvento": "2027-10-29",
+    "local": "Arena Central - Brasília, DF",
+    "mapAddress": "Arena Central, Brasília, DF",
+    "descricao": "Noite de Funk com MC Tuto. Garanta seu ingresso para uma experiência especial em Arena Central - Brasília, DF, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 69.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "21:00",
+    "img": "/uploads/demo/evento-64.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Brasília+DF",
+    "setores": {
+      "PISTA": 69.9,
+      "VIP INTENSE": 104.85,
+      "CAMAROTE": 139.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Funk"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 65,
+    "nome": "Djonga — Experience",
+    "categoria": "Rap e Trap",
+    "data": "05 NOV",
+    "dataEvento": "2027-11-05",
+    "local": "Pavilhão das Artes - Belo Horizonte, MG",
+    "mapAddress": "Pavilhão das Artes, Belo Horizonte, MG",
+    "descricao": "Djonga — Experience. Garanta seu ingresso para uma experiência especial em Pavilhão das Artes - Belo Horizonte, MG, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 99.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "21:00",
+    "img": "/uploads/demo/evento-65.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Belo+Horizonte+MG",
+    "setores": {
+      "PISTA": 99.9,
+      "VIP INTENSE": 149.85,
+      "CAMAROTE": 199.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Rap e Trap"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 66,
+    "nome": "MC Kako — Ao Vivo",
+    "categoria": "Funk",
+    "data": "12 NOV",
+    "dataEvento": "2027-11-12",
+    "local": "Arena das Luzes - Sorocaba, SP",
+    "mapAddress": "Arena das Luzes, Sorocaba, SP",
+    "descricao": "MC Kako — Ao Vivo. Garanta seu ingresso para uma experiência especial em Arena das Luzes - Sorocaba, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 119.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "20:00",
+    "img": "/uploads/demo/evento-66.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Sorocaba+SP",
+    "setores": {
+      "PISTA": 119.9,
+      "VIP INTENSE": 179.85,
+      "CAMAROTE": 239.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Funk"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 67,
+    "nome": "Mari Fernandez | Tour Especial",
+    "categoria": "Forró",
+    "data": "19 NOV",
+    "dataEvento": "2027-11-19",
+    "local": "Espaço Aurora - São José dos Campos, SP",
+    "mapAddress": "Espaço Aurora, São José dos Campos, SP",
+    "descricao": "Mari Fernandez | Tour Especial. Garanta seu ingresso para uma experiência especial em Espaço Aurora - São José dos Campos, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 129.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "18:00",
+    "img": "/uploads/demo/evento-67.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=São+José+dos+Campos+SP",
+    "setores": {
+      "PISTA": 129.9,
+      "VIP INTENSE": 194.85,
+      "CAMAROTE": 259.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Forró"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 68,
+    "nome": "Noite de Sertanejo com Simone Mendes",
+    "categoria": "Sertanejo",
+    "data": "26 NOV",
+    "dataEvento": "2027-11-26",
+    "local": "Espaço Via Norte - Curitiba, PR",
+    "mapAddress": "Espaço Via Norte, Curitiba, PR",
+    "descricao": "Noite de Sertanejo com Simone Mendes. Garanta seu ingresso para uma experiência especial em Espaço Via Norte - Curitiba, PR, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 149.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "22:00",
+    "img": "/uploads/demo/evento-68.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Curitiba+PR",
+    "setores": {
+      "PISTA": 149.9,
+      "VIP INTENSE": 224.85,
+      "CAMAROTE": 299.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Sertanejo"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 69,
+    "nome": "MC Kelvinho — Experience",
+    "categoria": "Funk",
+    "data": "03 DEZ",
+    "dataEvento": "2027-12-03",
+    "local": "Teatro do Vale - São José dos Campos, SP",
+    "mapAddress": "Teatro do Vale, São José dos Campos, SP",
+    "descricao": "MC Kelvinho — Experience. Garanta seu ingresso para uma experiência especial em Teatro do Vale - São José dos Campos, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 179.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "19:00",
+    "img": "/uploads/demo/evento-69.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=São+José+dos+Campos+SP",
+    "setores": {
+      "PISTA": 179.9,
+      "VIP INTENSE": 269.85,
+      "CAMAROTE": 359.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Funk"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 70,
+    "nome": "Pixote — Ao Vivo",
+    "categoria": "Pagode",
+    "data": "10 DEZ",
+    "dataEvento": "2027-12-10",
+    "local": "Arena Jardim - São Paulo, SP",
+    "mapAddress": "Arena Jardim, São Paulo, SP",
+    "descricao": "Pixote — Ao Vivo. Garanta seu ingresso para uma experiência especial em Arena Jardim - São Paulo, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 99.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "22:00",
+    "img": "/uploads/demo/evento-70.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=São+Paulo+SP",
+    "setores": {
+      "PISTA": 99.9,
+      "VIP INTENSE": 149.85,
+      "CAMAROTE": 199.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Pagode"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 71,
+    "nome": "Menos é Mais | Tour Especial",
+    "categoria": "Pagode",
+    "data": "17 DEZ",
+    "dataEvento": "2027-12-17",
+    "local": "Arena Atlântica - Santos, SP",
+    "mapAddress": "Arena Atlântica, Santos, SP",
+    "descricao": "Menos é Mais | Tour Especial. Garanta seu ingresso para uma experiência especial em Arena Atlântica - Santos, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 179.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "19:00",
+    "img": "/uploads/demo/evento-71.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Santos+SP",
+    "setores": {
+      "PISTA": 179.9,
+      "VIP INTENSE": 269.85,
+      "CAMAROTE": 359.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Pagode"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 72,
+    "nome": "Noite de Funk com MC Pedrinho",
+    "categoria": "Funk",
+    "data": "24 DEZ",
+    "dataEvento": "2027-12-24",
+    "local": "Espaço Vila Nova - São Paulo, SP",
+    "mapAddress": "Espaço Vila Nova, São Paulo, SP",
+    "descricao": "Noite de Funk com MC Pedrinho. Garanta seu ingresso para uma experiência especial em Espaço Vila Nova - São Paulo, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 149.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "21:00",
+    "img": "/uploads/demo/evento-72.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=São+Paulo+SP",
+    "setores": {
+      "PISTA": 149.9,
+      "VIP INTENSE": 224.85,
+      "CAMAROTE": 299.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Funk"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 73,
+    "nome": "Alexandre Pires — Experience",
+    "categoria": "Pagode",
+    "data": "31 DEZ",
+    "dataEvento": "2027-12-31",
+    "local": "Centro de Eventos Horizonte - Campinas, SP",
+    "mapAddress": "Centro de Eventos Horizonte, Campinas, SP",
+    "descricao": "Alexandre Pires — Experience. Garanta seu ingresso para uma experiência especial em Centro de Eventos Horizonte - Campinas, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 89.9,
+    "classificacao": "+16",
+    "duracao": "5 horas",
+    "abertura": "19:00",
+    "img": "/uploads/demo/evento-73.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Campinas+SP",
+    "setores": {
+      "PISTA": 89.9,
+      "VIP INTENSE": 134.85,
+      "CAMAROTE": 179.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Pagode"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 74,
+    "nome": "L7NNON — Ao Vivo",
+    "categoria": "Rap e Trap",
+    "data": "07 JAN",
+    "dataEvento": "2028-01-07",
+    "local": "Palco Imperial - Ribeirão Preto, SP",
+    "mapAddress": "Palco Imperial, Ribeirão Preto, SP",
+    "descricao": "L7NNON — Ao Vivo. Garanta seu ingresso para uma experiência especial em Palco Imperial - Ribeirão Preto, SP, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 129.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "21:00",
+    "img": "/uploads/demo/evento-74.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Ribeirão+Preto+SP",
+    "setores": {
+      "PISTA": 129.9,
+      "VIP INTENSE": 194.85,
+      "CAMAROTE": 259.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Rap e Trap"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": 75,
+    "nome": "Teto | Tour Especial",
+    "categoria": "Rap e Trap",
+    "data": "14 JAN",
+    "dataEvento": "2028-01-14",
+    "local": "Pátio Musical - Florianópolis, SC",
+    "mapAddress": "Pátio Musical, Florianópolis, SC",
+    "descricao": "Teto | Tour Especial. Garanta seu ingresso para uma experiência especial em Pátio Musical - Florianópolis, SC, com setores disponíveis, acesso digital e toda a praticidade da TicketNow.",
+    "preco": 79.9,
+    "classificacao": "+18",
+    "duracao": "5 horas",
+    "abertura": "19:00",
+    "img": "/uploads/demo/evento-75.svg",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Florianópolis+SC",
+    "setores": {
+      "PISTA": 79.9,
+      "VIP INTENSE": 119.85,
+      "CAMAROTE": 159.8
+    },
+    "destaques": [
+      "Ingressos digitais com compra rápida e segura",
+      "Setores disponíveis para diferentes perfis de público",
+      "Categoria: Rap e Trap"
+    ],
+    "status": "active",
+    "demo": true,
+    "criadoEm": "2026-11-19T12:00:00.000Z",
+    "atualizadoEm": "2026-11-19T12:00:00.000Z"
+  }
+]

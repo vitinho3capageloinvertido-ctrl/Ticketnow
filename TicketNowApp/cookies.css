@@ -1,0 +1,19 @@
+/* TicketNow - preferencias de privacidade */
+.tn-cookie-banner,.tn-cookie-modal{font-family:Arial,Helvetica,sans-serif;box-sizing:border-box;color:#f8f8f8;z-index:2147483000}
+.tn-cookie-banner *, .tn-cookie-modal *{box-sizing:border-box}
+.tn-cookie-banner{position:fixed;bottom:18px;left:18px;right:18px;max-width:1060px;margin:auto;background:#161616;border:1px solid #444;border-radius:15px;padding:22px;box-shadow:0 12px 45px #0008;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.tn-cookie-banner h2,.tn-cookie-modal h2{font-size:20px;color:#efb810;margin:0 0 8px}
+.tn-cookie-banner p,.tn-cookie-modal p{font-size:14px;line-height:1.55;color:#e0e0e0;margin:0}
+.tn-cookie-actions{display:flex;gap:9px;flex-wrap:wrap;flex-shrink:0}
+.tn-cookie-btn{cursor:pointer;border:1px solid #777;border-radius:8px;padding:11px 15px;font-size:13px;font-weight:700;background:transparent;color:#fff}
+.tn-cookie-btn:hover{filter:brightness(1.12)}
+.tn-cookie-btn.primary{background:#efb810;color:#151515;border-color:#efb810}
+.tn-cookie-overlay{position:fixed;inset:0;background:#000b;z-index:2147483001;display:flex;align-items:center;justify-content:center;padding:16px}
+.tn-cookie-modal{background:#171717;border:1px solid #484848;border-radius:15px;padding:26px;width:min(100%,540px);max-height:90vh;overflow:auto;box-shadow:0 15px 50px #0009}
+.tn-cookie-choice{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:17px 0;border-bottom:1px solid #444}
+.tn-cookie-choice strong{display:block;font-size:15px;margin-bottom:5px}
+.tn-cookie-choice small{color:#bbb;font-size:12px;line-height:1.5;display:block}
+.tn-cookie-choice input{width:20px;height:20px;accent-color:#efb810;flex-shrink:0}
+.tn-cookie-modal .tn-cookie-actions{margin-top:20px;justify-content:flex-end}
+.tn-cookie-manage-link{cursor:pointer;color:#efb810!important;text-decoration:underline!important;background:none!important;border:0!important;font-size:inherit!important;padding:0!important}
+@media(max-width:740px){.tn-cookie-banner{bottom:10px;left:10px;right:10px;display:block;padding:17px}.tn-cookie-actions{margin-top:15px}.tn-cookie-btn{flex:1;min-width:95px}.tn-cookie-modal{padding:19px}}
